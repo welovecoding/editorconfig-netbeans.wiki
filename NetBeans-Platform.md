@@ -22,3 +22,26 @@ if (value != null) {
   ...
 }
 ```
+
+Handle file locks
+
+```java
+  DataObject dataObject = ...;
+  FileObject fo = dataObject.getPrimaryFile();
+
+  FileLock lock = FileLock.NONE;
+
+  try {
+    if (!fo.isLocked()) {
+      BufferedOutputStream os = new BufferedOutputStream(fo.getOutputStream(lock));
+      os.write("Hello World".getBytes("ASCII"));
+      os.flush();
+      os.close();
+    }
+  } catch (IOException ex) {
+    Exceptions.printStackTrace(ex);
+    return false;
+  } finally {
+    lock.releaseLock();
+  }
+```
