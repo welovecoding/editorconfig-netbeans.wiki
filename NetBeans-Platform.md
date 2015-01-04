@@ -1,4 +1,4 @@
-Where does NetBeans install itself?
+## Where does NetBeans install itself?
 
 ```
 C:\Program Files\glassfish-4.1
@@ -8,7 +8,7 @@ C:\Users\Benny\.netbeans-derby
 C:\Users\Benny\AppData\Roaming\NetBeans
 ```
 
-Read file attributes
+## Read file attributes
 
 ```java
 import org.openide.filesystems.FileObject;
@@ -23,7 +23,7 @@ if (value != null) {
 }
 ```
 
-Handle file locks
+## Handle file locks
 
 ```java
   DataObject dataObject = ...;
@@ -44,4 +44,21 @@ Handle file locks
   } finally {
     lock.releaseLock();
   }
+```
+
+## Reformat code
+
+```java
+Reformat reformat = Reformat.get(document);
+reformat.lock();
+reformat.reformat(0, document.getLength());
+reformat.unlock();
+```
+
+## Change preferences in Editor
+
+```java
+Preferences codeStyle = CodeStylePreferences.get(file, file.getMIMEType()).getPreferences();
+codeStyle.putInt(SimpleValueNames.INDENT_SHIFT_WIDTH, 2);
+codeStyle.flush();
 ```
