@@ -1,4 +1,4 @@
-## How to test the plugin
+## How to run the plugin
 
 1. Click on "Clean and Build"
 1. Click on "Install/Reload in Development IDE"
