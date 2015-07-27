@@ -2,6 +2,15 @@
 
 There are two options for running this plugin; the first is aimed more at developers looking to modify or enhance the existing code, while the second is aimed more at developers who simply want to make use of `.editorconfig` files in their own projects.
 
+### Production Mode
+
+After downloading the [release](https://github.com/welovecoding/editorconfig-netbeans/releases) `editorconfig-{version}.nbm` file:
+
+1. Open NetBeans, select "Tools" > "Plugins"
+1. Switch to "Downloaded" tab and click "Add Plugins..."
+1. Browse to and select the `nbm` you downloaded
+1. Click "Install"
+
 ### Development Mode
 
 After cloning this repository:
@@ -11,15 +20,6 @@ After cloning this repository:
 1. In the "Projects" panel:
   1. Right-click and run the "Clean and Build" task
   1. Right-click and select the "Install/Reload in Development IDE" option
-
-### Production Mode
-
-After downloading the [release](https://github.com/welovecoding/editorconfig-netbeans/releases) `editorconfig-{version}.nbm` file:
-
-1. Open NetBeans, select "Tools" > "Plugins"
-1. Switch to "Downloaded" tab and click "Add Plugins..."
-1. Browse to and select the `nbm` you downloaded
-1. Click "Install"
 
 ## Verify or Debug Plugin
 
