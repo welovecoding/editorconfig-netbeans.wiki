@@ -1,7 +1,6 @@
 ## Local Wiki Navigation
 
 * [[Plugin Requirements|Requirements]]
-* [[Frequently Asked Questions|FAQ]]
 * [[Rule Evaluation|EditorConfig---Rule-Evaluation]]
 * [[Installation Instructions|Installation]]
 * [[Plugin Development|Plugin-Development]]
